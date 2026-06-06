@@ -1,0 +1,106 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   background:  #111827;
+   
+}
+
+.avatar {
+    width: 140px;
+    border-radius: 50%;
+     border: 4px solid #f97316;
+}
+
+.card {
+    width: 300px;
+    margin: 0 auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    
+    gap: 10px;
+align-items: center;
+    text-align: center;
+background: linear-gradient(
+    180deg,
+    #1b112c,
+    #151120
+);
+    color:  #f9fafb;
+    border-bottom: 6px solid #f97316;;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    transition: 0.3s;
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+.avatar{
+    transition: transform 0.3s ease;
+    .avatar{
+    box-shadow: 0 0 15px rgba(249,115,22,0.4);
+}
+}
+
+.avatar:hover{
+    transform: rotate(-5deg);
+}
+
+
+.bio {
+    color: #f97316;
+    font-size: 14px;
+    margin: 16px 0;
+}
+
+.info{
+    text-align: center;
+}
+
+h4{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+}
+
+h3{
+    margin-bottom: 8px;
+}
+
+p{
+    margin: 8px 0;
+}
+
+h4{
+    margin-top: 15px;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
